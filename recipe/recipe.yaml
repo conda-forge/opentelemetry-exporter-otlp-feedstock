@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-otlp
-  version: "1.46.1"
+  version: "1.46.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_exporter_otlp-${{ version }}.tar.gz
-  sha256: d05ed8e6872239c3d08d1dd9ba304b11aa78b367888fa304f97fdc8574deda85
+  sha256: 8eab8cfe2862ca3cc6b4205acfd5f6751ccf7bc0527974e6def32e4f80497d3d
 
 build:
   number: 0
