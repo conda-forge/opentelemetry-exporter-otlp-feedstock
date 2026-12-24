@@ -1,7 +1,7 @@
 bot:
   automerge: true
   check_solvable: true
-  inspection: update-grayskull
+  inspection: update
 conda_forge_output_validation: true
 github:
   branch_name: main
